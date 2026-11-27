@@ -1,4 +1,4 @@
-# truelist-io
+# Truelist
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-truelist-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://truelist.io/
+Truelist provides a robust email validation platform offering pay‑as‑you‑go credits that never expire and unlimited high‑volume plans. It helps businesses clean email lists, improve deliverability, and trust accuracy through a powerful verification API.
+
+**Areas:** Email Validation · API · SaaS · Data Quality · Marketing
+
+## Truelist on APIs.io
+
+Everything profiled for Truelist is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/truelist-io/](https://apis.io/providers/truelist-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Truelist Batch email validation API](https://apis.io/apis/truelist-io/truelist-io-batch-email-validation-api/) — A Batch is a collection of email addresses that are uploaded to be validated. Batches are processed in the background and can be checked on later.
+- [Truelist Me API](https://apis.io/apis/truelist-io/truelist-io-me-api/) — Everything about the user that is using the api
+- [Truelist Retrieving results API](https://apis.io/apis/truelist-io/truelist-io-retrieving-results-api/) — Endpoints used to retrieve the results of a batch validation.
+- [Truelist Single email validation API](https://apis.io/apis/truelist-io/truelist-io-single-email-validation-api/) — Endpoints used to validate a single email address. Validation occurs within the request cycle.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Truelist Agentic Access](https://apis.io/agentic-access/truelist-io/truelist-io-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [batch](https://apis.io/schemas/truelist-io/truelist-io-batch/)
+- [email_addresses](https://apis.io/schemas/truelist-io/truelist-io-email-addresses/)
+- [me](https://apis.io/schemas/truelist-io/truelist-io-me/)
+- [verify_inline](https://apis.io/schemas/truelist-io/truelist-io-verify-inline/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Truelist Io Context](https://apis.io/jsonld/truelist-io/truelist-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Truelist API Rules](https://apis.io/rules/truelist-io/truelist-io-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Truelist Authentication](https://apis.io/security/truelist-io/truelist-io-authentication/)
+- [Truelist Domain Security](https://apis.io/security/truelist-io/truelist-io-domain-security/)
+- [Truelist Trust Center](https://apis.io/security/truelist-io/truelist-io-trust-center/)
+- [Truelist Vulnerability Disclosure](https://apis.io/security/truelist-io/truelist-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Truelist Plans Pricing](https://apis.io/plans/truelist-io/truelist-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://truelist.io/)
+- [Documentation](https://truelist.io/docs)
+- [Getting started](https://truelist.io/docs)
+- [API reference](https://truelist.io/docs)
+- [Pricing](https://truelist.io/pricing)
+- [Changelog](https://truelist.io/changelog)
+- [Blog](https://truelist.io/blog)
+- [Security](https://truelist.io/security)
+- [Compliance](https://truelist.io/security)
+- [Terms of service](https://truelist.io/terms)
+- [Privacy policy](https://truelist.io/privacy)
+- [GitHub](https://github.com/Truelist-Labs)
+- [Status](https://status.truelist.io/)
+
+## API Evangelist rating
+
+**Kin Score 65.1** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 59.5 |
+| Access clarity | 61.3 |
+
+**Agent readiness 47.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/truelist-io/](https://apis.io/providers/truelist-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Truelist: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/truelist-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
